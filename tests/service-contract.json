@@ -1,0 +1,52 @@
+{
+  "extension": "seedream-by-ace-data-cloud",
+  "slug": "seedream",
+  "endpoint": "https://seedream.mcp.acedata.cloud/mcp",
+  "env_var": "ACEDATACLOUD_SEEDREAM_TOKEN",
+  "reference": "seedream_list_models",
+  "lookup": "seedream_get_task",
+  "source": "https://github.com/AceDataCloud/SeedreamMCP/tree/cafc75f34ec13d9e71f8ddfb5d0dc28017c7812f",
+  "tool_parameters": {
+    "seedream_list_models": [],
+    "seedream_list_sizes": [],
+    "seedream_generate_image": [
+      "prompt",
+      "model",
+      "size",
+      "sequential_image_generation",
+      "sequential_image_generation_options",
+      "response_format",
+      "watermark",
+      "output_format",
+      "callback_url",
+      "tools",
+      "optimize_prompt_options",
+      "background"
+    ],
+    "seedream_edit_image": [
+      "prompt",
+      "image",
+      "model",
+      "size",
+      "response_format",
+      "watermark",
+      "output_format",
+      "sequential_image_generation",
+      "sequential_image_generation_options",
+      "tools",
+      "optimize_prompt_options",
+      "background",
+      "callback_url"
+    ],
+    "seedream_get_task": [
+      "task_id"
+    ],
+    "seedream_get_tasks_batch": [
+      "task_ids"
+    ]
+  },
+  "artwork": {
+    "source": "https://cdn.acedata.cloud/9egrbn.png",
+    "sha256": "11cf92d7ba953e000433ca275a2416a89907208b299d854f033f13063d48248a"
+  }
+}
