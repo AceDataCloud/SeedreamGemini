@@ -1,5 +1,7 @@
 # Seedream by Ace Data Cloud for Gemini CLI
 
+New installations use `gemini extensions install https://github.com/AceDataCloud/SeedreamMCP`. On an existing installation, run `gemini extensions update seedream-by-ace-data-cloud`, accept the migration release and check for updates again to switch sources. The extension and credential setting names are preserved. For installations pinned to an old tag, install from the new repository URL.
+
 ![Seedream](assets/icon.png)
 
 Generate or edit a Seedream image and look up its original task. Ace Data Cloud maintains this independent integration for Gemini CLI.
